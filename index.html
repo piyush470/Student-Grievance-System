@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Grievance System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <h1>Student Grievance System</h1>
+      <nav>
+        <a href="index.html" class="active">Student Portal</a>
+        <a href="admin.html">Admin Panel</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Submit Grievance Card -->
+    <section class="card">
+      <h2>Submit a Grievance</h2>
+      <p class="subtitle">Fill out the form below. You will receive a Tracking ID after submission.</p>
+
+      <div id="formMessage" class="alert hidden"></div>
+
+      <form id="grievanceForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Student Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+          </div>
+          <div class="form-group">
+            <label for="roll">Roll Number</label>
+            <input type="text" id="roll" name="roll" placeholder="e.g. CS2201" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="name@college.edu" required>
+          </div>
+          <div class="form-group">
+            <label for="department">Department</label>
+            <select id="department" name="department" required>
+              <option value="">-- Select Department --</option>
+              <option value="Computer Science">Computer Science</option>
+              <option value="Information Technology">Information Technology</option>
+              <option value="Electronics">Electronics</option>
+              <option value="Mechanical">Mechanical</option>
+              <option value="Civil">Civil</option>
+              <option value="Electrical">Electrical</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="category">Grievance Category</label>
+            <select id="category" name="category" required>
+              <option value="">-- Select Category --</option>
+              <option value="Academic">Academic</option>
+              <option value="Examination">Examination</option>
+              <option value="Hostel">Hostel</option>
+              <option value="Library">Library</option>
+              <option value="Wi-Fi / Lab">Wi-Fi / Lab</option>
+              <option value="Fees">Fees</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Short title of your issue" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="description">Description</label>
+          <textarea id="description" name="description" rows="4" placeholder="Describe your grievance clearly..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Submit Grievance</button>
+        <button type="reset" class="btn btn-secondary">Clear</button>
+      </form>
+    </section>
+
+    <!-- Track Grievances Card -->
+    <section class="card">
+      <div class="section-header">
+        <div>
+          <h2>Track Grievances</h2>
+          <p class="subtitle">Search by Grievance ID, Roll Number, Name, or Subject.</p>
+        </div>
+        <div class="search-bar">
+          <input type="text" id="studentSearch" placeholder="e.g. GRV1001 or CS2201">
+          <button type="button" id="searchBtn" class="btn btn-primary">Search</button>
+          <button type="button" id="resetSearchBtn" class="btn btn-secondary">All</button>
+        </div>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Student</th>
+              <th>Category</th>
+              <th>Subject</th>
+              <th>Date</th>
+              <th>Status</th>
+              <th>Admin Remarks</th>
+            </tr>
+          </thead>
+          <tbody id="studentTableBody">
+            <tr><td colspan="7" class="empty">Loading grievances...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Student Grievance System &bull; Built with HTML, CSS, JS (AJAX), PHP &amp; XML</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

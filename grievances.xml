@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<grievances>
+  <grievance id="GRV1001">
+    <name>Aarav Sharma</name>
+    <roll>CS2201</roll>
+    <email>aarav.sharma@college.edu</email>
+    <department>Computer Science</department>
+    <category>Wi-Fi / Lab</category>
+    <subject>Slow internet in Computer Lab 2</subject>
+    <description>The internet connection in Lab 2 disconnects frequently during practical sessions.</description>
+    <date>2026-12-20</date>
+    <status>Pending</status>
+    <remarks>Waiting for IT department review.</remarks>
+  </grievance>
+  <grievance id="GRV1002">
+    <name>Priya Verma</name>
+    <roll>EC2215</roll>
+    <email>priya.verma@college.edu</email>
+    <department>Electronics</department>
+    <category>Library</category>
+    <subject>Need more copies of Digital Electronics textbook</subject>
+    <description>Only 2 copies are available for the entire 5th semester batch.</description>
+    <date>2026-12-22</date>
+    <status>In Progress</status>
+    <remarks>New book order has been requested from the librarian.</remarks>
+  </grievance>
+</grievances>

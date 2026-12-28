@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel - Student Grievance System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <h1>Admin Panel</h1>
+      <nav>
+        <a href="index.html">Student Portal</a>
+        <a href="admin.html" class="active">Admin Panel</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Summary Counts -->
+    <section class="stats-grid">
+      <div class="stat-card">
+        <span class="stat-label">Total</span>
+        <strong id="countTotal">0</strong>
+      </div>
+      <div class="stat-card pending">
+        <span class="stat-label">Pending</span>
+        <strong id="countPending">0</strong>
+      </div>
+      <div class="stat-card progress">
+        <span class="stat-label">In Progress</span>
+        <strong id="countProgress">0</strong>
+      </div>
+      <div class="stat-card resolved">
+        <span class="stat-label">Resolved</span>
+        <strong id="countResolved">0</strong>
+      </div>
+    </section>
+
+    <!-- Manage Grievances Card -->
+    <section class="card">
+      <div class="section-header">
+        <div>
+          <h2>Manage Grievances</h2>
+          <p class="subtitle">Update grievance status, add remarks, or delete entries.</p>
+        </div>
+        <div class="search-bar">
+          <select id="statusFilter">
+            <option value="All">All Statuses</option>
+            <option value="Pending">Pending</option>
+            <option value="In Progress">In Progress</option>
+            <option value="Resolved">Resolved</option>
+          </select>
+          <input type="text" id="adminSearch" placeholder="Search ID, Roll, Name...">
+          <button type="button" id="adminRefreshBtn" class="btn btn-primary">Filter</button>
+        </div>
+      </div>
+
+      <div id="adminMessage" class="alert hidden"></div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Student Details</th>
+              <th>Issue</th>
+              <th>Date</th>
+              <th>Status</th>
+              <th>Remarks</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="adminTableBody">
+            <tr><td colspan="7" class="empty">Loading grievances...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Student Grievance System &bull; Admin Panel</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
